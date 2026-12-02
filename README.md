@@ -10,7 +10,7 @@ I hold a BSc (Hons) in Software Engineering and am currently completing a Master
 
 ## 👩🏽‍💻 About Me
 
-- Over 2 years of experience across software development, BI and data engineering.
+- Experience across software development, BI and data engineering.
 - Experience building and maintaining ETL pipelines, data integrations and analytical data models.
 - Hands-on experience with Google Cloud Platform and Microsoft Azure.
 - Interested in distributed data processing, modern data architectures, Machine Learning and MLOps.
