@@ -6,24 +6,16 @@ I am a Software Engineer with experience in Data Engineering, Business Intellige
 
 I hold a BSc (Hons) in Software Engineering and am currently completing a Master's in Artificial Intelligence.
 
----
-
-## 👩🏽‍💻 About Me
-
-- Experience across software development, BI and data engineering.
-- Experience building and maintaining ETL pipelines, data integrations and analytical data models.
-- Hands-on experience with Google Cloud Platform and Microsoft Azure.
-- Interested in distributed data processing, modern data architectures, Machine Learning and MLOps.
-- Passionate about using technology and AI to solve practical problems.
-
----
-
 ## 🛠️ Technical Skills
 
 **Programming & Query Languages**
 - Python, SQL, JavaScript, C#
 
+**Frontend Development**
+-HTML5, CSS3, JavaScript, React.js
+
 **Data Engineering & Analytics**
+- SQL, MongoDB
 - Microsoft Fabric
 - Apache Spark / PySpark
 - Google BigQuery
@@ -63,23 +55,6 @@ I hold a BSc (Hons) in Software Engineering and am currently completing a Master
 - CI/CD
 - Visual Studio Code
 
----
-
-## 🚀 Featured Projects
-
-### Data Engineering
-- **Banking Transactions Lakehouse** – Building a modern data engineering solution using PySpark, Delta Lake and medallion architecture.
-- **City Data API Integration** – Integrating external APIs using asynchronous JavaScript.
-- **Weather Data Integration System** – Developing an API-based data integration application.
-
-### Machine Learning & AI
-- **Crime Forecasting ML** – A predictive modelling project using Python, machine learning and geospatial analysis.
-- **Azure ML Deployment Pipeline** – Exploring the deployment and operationalisation of machine learning models.
-
-### Business Intelligence
-- **BI Analytics & Data Pipelines** – Working with data integration, transformation, validation and dashboard development.
-
----
 
 ## 🎓 Certifications
 
@@ -89,26 +64,6 @@ I hold a BSc (Hons) in Software Engineering and am currently completing a Master
 - Microsoft Certified: Azure AI Fundamentals (AI-900)
 - Microsoft Certified: Azure Fundamentals (AZ-900)
 
-**Microsoft Applied Skills**
-- Build a generative AI solution with Azure OpenAI Service
-- Develop AI solutions with Azure AI Document Intelligence
-- Develop natural language processing solutions with Azure AI Language
-
----
-
-## 📚 Currently Learning
-
-- Advanced Data Engineering with PySpark and Delta Lake
-- Microsoft Fabric and modern Lakehouse architectures
-- Azure Databricks
-- MLOps and production AI systems
-- Data orchestration, testing and CI/CD
-
----
-
-## 🤝 Let's Connect
-
-I am interested in opportunities and collaborations involving Data Engineering, Cloud Engineering, Artificial Intelligence and Machine Learning.
 
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/lesego-moloi-7965b3198/)
 - **GitHub:** [Explore my repositories](https://github.com/lesego-dev)
