@@ -12,7 +12,8 @@ I hold a BSc (Hons) in Software Engineering and am currently completing a Master
 - Python, SQL, JavaScript, C#
 
 **Frontend Development**
--HTML5, CSS3, JavaScript, React.js
+
+- HTML5, CSS3, JavaScript, React.js
 
 **Data Engineering & Analytics**
 - SQL, MongoDB
